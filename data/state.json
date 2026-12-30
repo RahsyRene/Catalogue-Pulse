@@ -1,15 +1,15 @@
 {
   "initialized": true,
   "last_error": {},
-  "last_scan_count": 392,
+  "last_scan_count": 417,
   "last_success_date": "2026-12-30",
   "products": {
     "E422992-000": {
       "active": true,
       "category": "tops",
       "discount": 47.0,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/422992/item/eugoods_16_422992_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518121+00:00",
+      "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/422992/item/eugoods_11_422992_3x4.jpg",
+      "last_seen": "2026-12-30T06:21:00.970382+00:00",
       "name": "T-Shirt (Rundhals)",
       "original_price": 14.9,
       "price": 7.9,
@@ -315,7 +315,7 @@
       "category": "tops",
       "discount": 50.3,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/465185/item/eugoods_42_465185_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518019+00:00",
+      "last_seen": "2026-12-30T06:21:00.970269+00:00",
       "name": "AIRism Baumwolle T-Shirt (oversized, Rundhals)",
       "original_price": 19.9,
       "price": 9.9,
@@ -515,7 +515,7 @@
       "category": "tops",
       "discount": 50.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/473295/item/goods_61_473295_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518106+00:00",
+      "last_seen": "2026-12-30T06:21:00.970370+00:00",
       "name": "Bügelfreies Hemd (Slim Fit, Kent-Kragen, kariert)",
       "original_price": 39.9,
       "price": 19.9,
@@ -530,7 +530,7 @@
       "category": "tops",
       "discount": 50.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/473297/item/goods_64_473297_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518095+00:00",
+      "last_seen": "2026-12-30T06:21:00.970360+00:00",
       "name": "Bügelfreies Hemd (Slim Fit, New-Kent-Kragen, kariert)",
       "original_price": 39.9,
       "price": 19.9,
@@ -800,7 +800,7 @@
       "category": "jackets",
       "discount": 20.0,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/478550/item/eugoods_30_478550_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518500+00:00",
+      "last_seen": "2026-12-30T06:21:00.970696+00:00",
       "name": "Milano Strickjacke (gerippt, Polokragen)",
       "original_price": 49.9,
       "price": 39.9,
@@ -937,7 +937,7 @@
       "category": "jackets",
       "discount": 42.9,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/479755/item/eugoods_69_479755_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518144+00:00",
+      "last_seen": "2026-12-30T06:21:00.970410+00:00",
       "name": "PUFFERTECH Jacke",
       "original_price": 69.9,
       "price": 39.9,
@@ -1023,19 +1023,19 @@
       "url": "https://www.uniqlo.com/de/de/products/E481040-000/01?colorDisplayCode=05&sizeDisplayCode=004"
     },
     "E481224-000": {
-      "active": false,
+      "active": true,
       "category": "tops",
-      "discount": 50.1,
+      "discount": 67.7,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/481224/item/eugoods_01_481224_3x4.jpg",
-      "last_seen": "2026-12-22T17:11:07.326901+00:00",
+      "last_seen": "2026-12-30T06:21:00.970058+00:00",
       "name": "Flanellhemd (Kent-Kragen, kariert)",
       "original_price": 39.9,
-      "price": 19.9,
+      "price": 12.9,
       "product_id": "E481224-000",
       "sizes": [
-        "M"
+        "L"
       ],
-      "url": "https://www.uniqlo.com/de/de/products/E481224-000/01?colorDisplayCode=01&sizeDisplayCode=004"
+      "url": "https://www.uniqlo.com/de/de/products/E481224-000/01?colorDisplayCode=01&sizeDisplayCode=005"
     },
     "E481225-000": {
       "active": false,
@@ -1147,14 +1147,15 @@
       "category": "jackets",
       "discount": 20.0,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/481731/item/eugoods_15_481731_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518489+00:00",
+      "last_seen": "2026-12-30T06:21:00.970687+00:00",
       "name": "Milano Strickjacke (gerippt, Reißverschluss)",
       "original_price": 49.9,
       "price": 39.9,
       "product_id": "E481731-000",
       "sizes": [
         "S",
-        "M"
+        "M",
+        "L"
       ],
       "url": "https://www.uniqlo.com/de/de/products/E481731-000/00?colorDisplayCode=09&sizeDisplayCode=003"
     },
@@ -1223,7 +1224,7 @@
       "category": "tops",
       "discount": 33.4,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/482304/item/eugoods_63_482304_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518331+00:00",
+      "last_seen": "2026-12-30T06:21:00.970551+00:00",
       "name": "DRY Piqué Poloshirt",
       "original_price": 29.9,
       "price": 19.9,
@@ -1911,19 +1912,19 @@
       "url": "https://www.uniqlo.com/de/de/products/E484855-000/01?colorDisplayCode=59&sizeDisplayCode=005"
     },
     "E484875-000": {
-      "active": false,
+      "active": true,
       "category": "pants",
       "discount": 60.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/484875/item/eugoods_01_484875_3x4.jpg",
-      "last_seen": "2026-12-29T19:20:56.685295+00:00",
+      "last_seen": "2026-12-30T06:21:00.970148+00:00",
       "name": "Hose (Barrel Leg)",
       "original_price": 49.9,
       "price": 19.9,
       "product_id": "E484875-000",
       "sizes": [
-        "L"
+        "S"
       ],
-      "url": "https://www.uniqlo.com/de/de/products/E484875-000/01?colorDisplayCode=01&sizeDisplayCode=005"
+      "url": "https://www.uniqlo.com/de/de/products/E484875-000/01?colorDisplayCode=01&sizeDisplayCode=003"
     },
     "E484876-000": {
       "active": false,
@@ -2082,7 +2083,7 @@
       "category": "jackets",
       "discount": 50.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/485340/item/eugoods_19_485340_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518082+00:00",
+      "last_seen": "2026-12-30T06:21:00.970349+00:00",
       "name": "Soufflé Yarn Strickjacke (Relaxed Fit)",
       "original_price": 39.9,
       "price": 19.9,
@@ -2146,7 +2147,7 @@
       "category": "tops",
       "discount": 33.4,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/485565/item/eugoods_55_485565_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518309+00:00",
+      "last_seen": "2026-12-30T06:21:00.970532+00:00",
       "name": "DRY Piqué Poloshirt (gestreift)",
       "original_price": 29.9,
       "price": 19.9,
@@ -2178,7 +2179,7 @@
       "category": "tops",
       "discount": 33.4,
       "image_url": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485567/item/goods_69_485567_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518299+00:00",
+      "last_seen": "2026-12-30T06:21:00.970524+00:00",
       "name": "DRY Piqué Poloshirt (gestreift)",
       "original_price": 29.9,
       "price": 19.9,
@@ -2188,7 +2189,7 @@
         "M",
         "L"
       ],
-      "url": "https://www.uniqlo.com/de/de/products/E485567-000/00?colorDisplayCode=69&sizeDisplayCode=003"
+      "url": "https://www.uniqlo.com/de/de/products/E485567-000/00?colorDisplayCode=01&sizeDisplayCode=003"
     },
     "E485595-000": {
       "active": false,
@@ -2326,19 +2327,19 @@
       "url": "https://www.uniqlo.com/de/de/products/E486086-000/00?colorDisplayCode=04&sizeDisplayCode=005"
     },
     "E486087-000": {
-      "active": false,
+      "active": true,
       "category": "tops",
       "discount": 60.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486087/item/eugoods_31_486087_3x4.jpg",
-      "last_seen": "2026-12-29T21:35:46.985834+00:00",
+      "last_seen": "2026-12-30T06:21:00.970141+00:00",
       "name": "100 % Lammwolle Pullover (Fair Isle Muster, Rundhals)",
       "original_price": 49.9,
       "price": 19.9,
       "product_id": "E486087-000",
       "sizes": [
-        "L"
+        "M"
       ],
-      "url": "https://www.uniqlo.com/de/de/products/E486087-000/00?colorDisplayCode=31&sizeDisplayCode=005"
+      "url": "https://www.uniqlo.com/de/de/products/E486087-000/00?colorDisplayCode=09&sizeDisplayCode=004"
     },
     "E486103-000": {
       "active": false,
@@ -2360,7 +2361,7 @@
       "category": "jackets",
       "discount": 33.4,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486116/item/eugoods_57_486116_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518287+00:00",
+      "last_seen": "2026-12-30T06:21:00.970514+00:00",
       "name": "Winddichter Fleece Parka",
       "original_price": 59.9,
       "price": 39.9,
@@ -2377,7 +2378,7 @@
       "category": "tops",
       "discount": 43.0,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486117/item/eugoods_28_486117_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518138+00:00",
+      "last_seen": "2026-12-30T06:21:00.970404+00:00",
       "name": "Sweatshirt",
       "original_price": 34.9,
       "price": 19.9,
@@ -2422,7 +2423,7 @@
       "category": "tops",
       "discount": 40.2,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486129/item/eugoods_17_486129_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518154+00:00",
+      "last_seen": "2026-12-30T06:21:00.970422+00:00",
       "name": "Velours Langarmshirt (soft, Rollkragen)",
       "original_price": 24.9,
       "price": 14.9,
@@ -2439,7 +2440,7 @@
       "category": "jackets",
       "discount": 14.3,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486171/item/eugoods_19_486171_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518526+00:00",
+      "last_seen": "2026-12-30T06:21:00.970719+00:00",
       "name": "PUFFERTECH Jacke",
       "original_price": 69.9,
       "price": 59.9,
@@ -2456,7 +2457,7 @@
       "category": "jackets",
       "discount": 12.5,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486172/item/eugoods_27_486172_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518548+00:00",
+      "last_seen": "2026-12-30T06:21:00.970736+00:00",
       "name": "PUFFERTECH Parka",
       "original_price": 79.9,
       "price": 69.9,
@@ -2473,7 +2474,7 @@
       "category": "jackets",
       "discount": 45.5,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486177/item/eugoods_26_486177_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518129+00:00",
+      "last_seen": "2026-12-30T06:21:00.970392+00:00",
       "name": "Daunenjacke (leicht, Wide Fit)",
       "original_price": 109.9,
       "price": 59.9,
@@ -2505,7 +2506,7 @@
       "category": "tops",
       "discount": 67.7,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486590/item/eugoods_03_486590_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.517874+00:00",
+      "last_seen": "2026-12-30T06:21:00.970051+00:00",
       "name": "Hemd (Regular Fit, Kent-Kragen, gestreift)",
       "original_price": 39.9,
       "price": 12.9,
@@ -2535,7 +2536,7 @@
       "category": "tops",
       "discount": 67.7,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486597/item/eugoods_66_486597_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.517863+00:00",
+      "last_seen": "2026-12-30T06:21:00.970043+00:00",
       "name": "Flanellhemd (Kent-Kragen, kariert)",
       "original_price": 39.9,
       "price": 12.9,
@@ -2547,20 +2548,19 @@
       "url": "https://www.uniqlo.com/de/de/products/E486597-000/01?colorDisplayCode=66&sizeDisplayCode=003"
     },
     "E486602-000": {
-      "active": false,
+      "active": true,
       "category": "tops",
       "discount": 67.7,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486602/item/eugoods_55_486602_3x4.jpg",
-      "last_seen": "2026-12-29T21:05:53.789333+00:00",
+      "last_seen": "2026-12-30T06:21:00.970035+00:00",
       "name": "Flanellhemd (Kent-Kragen, kariert)",
       "original_price": 39.9,
       "price": 12.9,
       "product_id": "E486602-000",
       "sizes": [
-        "S",
-        "M"
+        "S"
       ],
-      "url": "https://www.uniqlo.com/de/de/products/E486602-000/00?colorDisplayCode=09&sizeDisplayCode=003"
+      "url": "https://www.uniqlo.com/de/de/products/E486602-000/00?colorDisplayCode=55&sizeDisplayCode=003"
     },
     "E486604-000": {
       "active": false,
@@ -2608,26 +2608,26 @@
       "url": "https://www.uniqlo.com/de/de/products/E486612-000/00?colorDisplayCode=65&sizeDisplayCode=003"
     },
     "E486614-000": {
-      "active": false,
+      "active": true,
       "category": "tops",
       "discount": 67.7,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486614/item/eugoods_57_486614_3x4.jpg",
-      "last_seen": "2026-12-29T22:05:56.744208+00:00",
+      "last_seen": "2026-12-30T06:21:00.970023+00:00",
       "name": "Easy Care Hemd (soft)",
       "original_price": 39.9,
       "price": 12.9,
       "product_id": "E486614-000",
       "sizes": [
-        "L"
+        "M"
       ],
-      "url": "https://www.uniqlo.com/de/de/products/E486614-000/00?colorDisplayCode=57&sizeDisplayCode=005"
+      "url": "https://www.uniqlo.com/de/de/products/E486614-000/00?colorDisplayCode=57&sizeDisplayCode=004"
     },
     "E486615-000": {
       "active": true,
       "category": "tops",
       "discount": 50.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486615/item/eugoods_57_486615_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518071+00:00",
+      "last_seen": "2026-12-30T06:21:00.970340+00:00",
       "name": "Flanellhemd (kariert)",
       "original_price": 39.9,
       "price": 19.9,
@@ -2655,11 +2655,11 @@
       "url": "https://www.uniqlo.com/de/de/products/E486816-000/00?colorDisplayCode=09&sizeDisplayCode=005"
     },
     "E486817-000": {
-      "active": false,
+      "active": true,
       "category": "jackets",
       "discount": 62.6,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486817/item/eugoods_32_486817_3x4.jpg",
-      "last_seen": "2026-12-28T19:51:09.823338+00:00",
+      "last_seen": "2026-12-30T06:21:00.970074+00:00",
       "name": "Blouson (Kapuze)",
       "original_price": 79.9,
       "price": 29.9,
@@ -2670,11 +2670,11 @@
       "url": "https://www.uniqlo.com/de/de/products/E486817-000/00?colorDisplayCode=32&sizeDisplayCode=005"
     },
     "E486818-000": {
-      "active": false,
+      "active": true,
       "category": "jackets",
       "discount": 63.7,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486818/item/eugoods_09_486818_3x4.jpg",
-      "last_seen": "2026-12-29T08:16:03.625633+00:00",
+      "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486818/item/eugoods_07_486818_3x4.jpg",
+      "last_seen": "2026-12-30T06:21:00.970068+00:00",
       "name": "Wollmix Mantel (kurz)",
       "original_price": 109.9,
       "price": 39.9,
@@ -2682,14 +2682,14 @@
       "sizes": [
         "S"
       ],
-      "url": "https://www.uniqlo.com/de/de/products/E486818-000/00?colorDisplayCode=09&sizeDisplayCode=003"
+      "url": "https://www.uniqlo.com/de/de/products/E486818-000/00?colorDisplayCode=07&sizeDisplayCode=003"
     },
     "E486821-000": {
       "active": true,
       "category": "jackets",
       "discount": 37.5,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486821/item/eugoods_57_486821_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518246+00:00",
+      "last_seen": "2026-12-30T06:21:00.970481+00:00",
       "name": "Blouson (kurz)",
       "original_price": 79.9,
       "price": 49.9,
@@ -2706,7 +2706,7 @@
       "category": "pants",
       "discount": 33.4,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486822/item/eugoods_69_486822_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518280+00:00",
+      "last_seen": "2026-12-30T06:21:00.970508+00:00",
       "name": "Easy 7/8 Hose (Flanell)",
       "original_price": 29.9,
       "price": 19.9,
@@ -2737,7 +2737,7 @@
       "category": "jackets",
       "discount": 55.6,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/486986/item/eugoods_37_486986_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.517902+00:00",
+      "last_seen": "2026-12-30T06:21:00.970168+00:00",
       "name": "Blouson (gerippt)",
       "original_price": 89.9,
       "price": 39.9,
@@ -2814,7 +2814,7 @@
       "category": "pants",
       "discount": 60.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/487261/item/eugoods_36_487261_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.517894+00:00",
+      "last_seen": "2026-12-30T06:21:00.970131+00:00",
       "name": "Warme Hose (gefüttert)",
       "original_price": 49.9,
       "price": 19.9,
@@ -2861,7 +2861,7 @@
       "category": "jackets",
       "discount": 60.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/487488/item/eugoods_57_487488_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.517881+00:00",
+      "last_seen": "2026-12-30T06:21:00.970121+00:00",
       "name": "Merinowollmix Strickjacke",
       "original_price": 49.9,
       "price": 19.9,
@@ -2917,26 +2917,26 @@
       "url": "https://www.uniqlo.com/de/de/products/E487680-000/00?colorDisplayCode=64&sizeDisplayCode=004"
     },
     "E487688-000": {
-      "active": false,
+      "active": true,
       "category": "jackets",
       "discount": 50.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/487688/item/eugoods_56_487688_3x4.jpg",
-      "last_seen": "2026-12-29T18:40:53.806729+00:00",
+      "last_seen": "2026-12-30T06:21:00.970333+00:00",
       "name": "Jacke",
       "original_price": 59.9,
       "price": 29.9,
       "product_id": "E487688-000",
       "sizes": [
-        "S"
+        "M"
       ],
-      "url": "https://www.uniqlo.com/de/de/products/E487688-000/00?colorDisplayCode=56&sizeDisplayCode=003"
+      "url": "https://www.uniqlo.com/de/de/products/E487688-000/00?colorDisplayCode=56&sizeDisplayCode=004"
     },
     "E487689-000": {
       "active": true,
       "category": "jackets",
       "discount": 25.0,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/487689/item/eugoods_33_487689_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518465+00:00",
+      "last_seen": "2026-12-30T06:21:00.970667+00:00",
       "name": "Blouson (gefüttert, kurz)",
       "original_price": 79.9,
       "price": 59.9,
@@ -2968,7 +2968,7 @@
       "category": "pants",
       "discount": 40.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/487851/item/eugoods_10_487851_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518195+00:00",
+      "last_seen": "2026-12-30T06:21:00.970454+00:00",
       "name": "Cord Hose (Wide Fit)",
       "original_price": 49.9,
       "price": 29.9,
@@ -3090,7 +3090,7 @@
       "category": "pants",
       "discount": 25.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/487957/item/eugoods_69_487957_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518419+00:00",
+      "last_seen": "2026-12-30T06:21:00.970627+00:00",
       "name": "SMART Bundfaltenhose (Wide Fit)",
       "original_price": 39.9,
       "price": 29.9,
@@ -3107,7 +3107,7 @@
       "category": "tops",
       "discount": 13.4,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/487962/item/eugoods_11_487962_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518540+00:00",
+      "last_seen": "2026-12-30T06:21:00.970730+00:00",
       "name": "T-Shirt (boxy, cropped)",
       "original_price": 14.9,
       "price": 12.9,
@@ -3154,7 +3154,7 @@
       "category": "pants",
       "discount": 33.4,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/488219/item/eugoods_17_488219_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518271+00:00",
+      "last_seen": "2026-12-30T06:21:00.970501+00:00",
       "name": "Easy 7/8 Hose (Flanell, kariert)",
       "original_price": 29.9,
       "price": 19.9,
@@ -3171,7 +3171,7 @@
       "category": "pants",
       "discount": 33.4,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/488220/item/eugoods_68_488220_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518262+00:00",
+      "last_seen": "2026-12-30T06:21:00.970494+00:00",
       "name": "Easy 7/8 Hose (Flanell, kariert)",
       "original_price": 29.9,
       "price": 19.9,
@@ -3234,7 +3234,7 @@
       "category": "pants",
       "discount": 40.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/488397/item/eugoods_66_488397_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518186+00:00",
+      "last_seen": "2026-12-30T06:21:00.970447+00:00",
       "name": "EZY Jeans (Barrel Leg)",
       "original_price": 49.9,
       "price": 29.9,
@@ -3262,11 +3262,11 @@
       "url": "https://www.uniqlo.com/de/de/products/E488459-000/00?colorDisplayCode=33&sizeDisplayCode=005"
     },
     "E488520-000": {
-      "active": false,
+      "active": true,
       "category": "tops",
       "discount": 57.3,
-      "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/488520/item/eugoods_55_488520_3x4.jpg",
-      "last_seen": "2026-12-29T22:31:21.435318+00:00",
+      "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/488520/item/eugoods_11_488520_3x4.jpg",
+      "last_seen": "2026-12-30T06:21:00.970162+00:00",
       "name": "Oxford Hemd (boxy)",
       "original_price": 34.9,
       "price": 14.9,
@@ -3274,7 +3274,7 @@
       "sizes": [
         "S"
       ],
-      "url": "https://www.uniqlo.com/de/de/products/E488520-000/00?colorDisplayCode=63&sizeDisplayCode=003"
+      "url": "https://www.uniqlo.com/de/de/products/E488520-000/00?colorDisplayCode=00&sizeDisplayCode=003"
     },
     "E488522-000": {
       "active": false,
@@ -3326,7 +3326,7 @@
       "category": "jackets",
       "discount": 40.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/488747/item/eugoods_32_488747_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518177+00:00",
+      "last_seen": "2026-12-30T06:21:00.970439+00:00",
       "name": "Fleece Blouson (gefüttert)",
       "original_price": 49.9,
       "price": 29.9,
@@ -3339,19 +3339,19 @@
       "url": "https://www.uniqlo.com/de/de/products/E488747-000/00?colorDisplayCode=32&sizeDisplayCode=003"
     },
     "E488751-000": {
-      "active": false,
+      "active": true,
       "category": "tops",
       "discount": 60.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/488751/item/eugoods_38_488751_3x4.jpg",
-      "last_seen": "2026-12-28T19:21:08.597242+00:00",
+      "last_seen": "2026-12-30T06:21:00.970115+00:00",
       "name": "Poloshirt (Langarm)",
       "original_price": 49.9,
       "price": 19.9,
       "product_id": "E488751-000",
       "sizes": [
-        "L"
+        "S"
       ],
-      "url": "https://www.uniqlo.com/de/de/products/E488751-000/00?colorDisplayCode=38&sizeDisplayCode=005"
+      "url": "https://www.uniqlo.com/de/de/products/E488751-000/00?colorDisplayCode=38&sizeDisplayCode=003"
     },
     "E488758-000": {
       "active": false,
@@ -3373,7 +3373,7 @@
       "category": "jackets",
       "discount": 40.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/488760/item/eugoods_30_488760_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518167+00:00",
+      "last_seen": "2026-12-30T06:21:00.970431+00:00",
       "name": "100 % Lammwolle Strickjacke (V-Ausschnitt)",
       "original_price": 49.9,
       "price": 29.9,
@@ -3450,7 +3450,7 @@
       "category": "tops",
       "discount": 50.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/488794/item/eugoods_38_488794_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518063+00:00",
+      "last_seen": "2026-12-30T06:21:00.970328+00:00",
       "name": "Flanellhemd (kariert)",
       "original_price": 39.9,
       "price": 19.9,
@@ -3482,7 +3482,7 @@
       "category": "tops",
       "discount": 50.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/488796/item/eugoods_69_488796_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518054+00:00",
+      "last_seen": "2026-12-30T06:21:00.970321+00:00",
       "name": "Oxford Hemd (oversized)",
       "original_price": 39.9,
       "price": 19.9,
@@ -3497,7 +3497,7 @@
       "category": "tops",
       "discount": 50.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/488797/item/eugoods_54_488797_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518046+00:00",
+      "last_seen": "2026-12-30T06:21:00.970314+00:00",
       "name": "Oxfordhemd (oversized, gestreift)",
       "original_price": 39.9,
       "price": 19.9,
@@ -3512,7 +3512,7 @@
       "category": "tops",
       "discount": 50.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/488798/item/eugoods_32_488798_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518038+00:00",
+      "last_seen": "2026-12-30T06:21:00.970307+00:00",
       "name": "Oxfordhemd (oversized, gestreift)",
       "original_price": 39.9,
       "price": 19.9,
@@ -3542,7 +3542,7 @@
       "category": "jackets",
       "discount": 50.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/488828/item/eugoods_09_488828_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518028+00:00",
+      "last_seen": "2026-12-30T06:21:00.970299+00:00",
       "name": "Jeansjacke",
       "original_price": 59.9,
       "price": 29.9,
@@ -3706,17 +3706,18 @@
       "url": "https://www.uniqlo.com/de/de/products/E489379-000/01?colorDisplayCode=60&sizeDisplayCode=003"
     },
     "E489415-000": {
-      "active": false,
+      "active": true,
       "category": "pants",
       "discount": 50.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/489415/item/eugoods_37_489415_3x4.jpg",
-      "last_seen": "2026-12-29T21:46:02.898720+00:00",
+      "last_seen": "2026-12-30T06:21:00.970289+00:00",
       "name": "SMART Bundfaltenhose (Wide Fit, kariert)",
       "original_price": 39.9,
       "price": 19.9,
       "product_id": "E489415-000",
       "sizes": [
-        "M"
+        "M",
+        "L"
       ],
       "url": "https://www.uniqlo.com/de/de/products/E489415-000/00?colorDisplayCode=37&sizeDisplayCode=004"
     },
@@ -3886,19 +3887,19 @@
       "url": "https://www.uniqlo.com/de/de/products/E491002-000/00?colorDisplayCode=09&sizeDisplayCode=004"
     },
     "E491093-000": {
-      "active": false,
+      "active": true,
       "category": "pants",
-      "discount": 25.1,
+      "discount": 50.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/491093/item/eugoods_04_491093_3x4.jpg",
-      "last_seen": "2026-12-28T18:16:04.653271+00:00",
+      "last_seen": "2026-12-30T06:21:00.970280+00:00",
       "name": "Warme Jogginghose (gefüttert)",
       "original_price": 39.9,
-      "price": 29.9,
+      "price": 19.9,
       "product_id": "E491093-000",
       "sizes": [
-        "M"
+        "L"
       ],
-      "url": "https://www.uniqlo.com/de/de/products/E491093-000/00?colorDisplayCode=04&sizeDisplayCode=004"
+      "url": "https://www.uniqlo.com/de/de/products/E491093-000/00?colorDisplayCode=04&sizeDisplayCode=005"
     },
     "E491119-000": {
       "active": false,
@@ -3920,7 +3921,7 @@
       "category": "jackets",
       "discount": 37.5,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/491206/item/eugoods_34_491206_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518239+00:00",
+      "last_seen": "2026-12-30T06:21:00.970474+00:00",
       "name": "Blouson (kurz, gemustert)",
       "original_price": 79.9,
       "price": 49.9,
@@ -3933,26 +3934,26 @@
       "url": "https://www.uniqlo.com/de/de/products/E491206-000/00?colorDisplayCode=34&sizeDisplayCode=003"
     },
     "E491216-000": {
-      "active": false,
+      "active": true,
       "category": "pants",
       "discount": 60.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/491216/item/eugoods_01_491216_3x4.jpg",
-      "last_seen": "2026-12-29T16:35:55.308324+00:00",
+      "last_seen": "2026-12-30T06:21:00.970103+00:00",
       "name": "Hose (Barrel Leg, lang)",
       "original_price": 49.9,
       "price": 19.9,
       "product_id": "E491216-000",
       "sizes": [
-        "M"
+        "L"
       ],
-      "url": "https://www.uniqlo.com/de/de/products/E491216-000/01?colorDisplayCode=01&sizeDisplayCode=004"
+      "url": "https://www.uniqlo.com/de/de/products/E491216-000/01?colorDisplayCode=01&sizeDisplayCode=005"
     },
     "E491268-000": {
       "active": true,
       "category": "pants",
       "discount": 33.4,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/491268/item/eugoods_19_491268_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518254+00:00",
+      "last_seen": "2026-12-30T06:21:00.970487+00:00",
       "name": "Fleece Jogginghose",
       "original_price": 29.9,
       "price": 19.9,
@@ -3969,7 +3970,7 @@
       "category": "jackets",
       "discount": 37.5,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/491292/item/eugoods_39_491292_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.518230+00:00",
+      "last_seen": "2026-12-30T06:21:00.970468+00:00",
       "name": "Blouson",
       "original_price": 79.9,
       "price": 49.9,
@@ -3986,7 +3987,7 @@
       "category": "tops",
       "discount": 74.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/491360/item/eugoods_67_491360_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.517850+00:00",
+      "last_seen": "2026-12-30T06:21:00.970000+00:00",
       "name": "3D Knit Pullover (nahtlos, Polokragen)",
       "original_price": 49.9,
       "price": 12.9,
@@ -4048,7 +4049,7 @@
       "category": "tops",
       "discount": 74.1,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/491365/item/eugoods_64_491365_3x4.jpg",
-      "last_seen": "2026-12-30T06:15:57.517824+00:00",
+      "last_seen": "2026-12-30T06:21:00.969979+00:00",
       "name": "3D Knit Rollkragenpullover (nahtlos)",
       "original_price": 49.9,
       "price": 12.9,
@@ -4059,19 +4060,19 @@
       "url": "https://www.uniqlo.com/de/de/products/E491365-000/00?colorDisplayCode=69&sizeDisplayCode=003"
     },
     "E491380-000": {
-      "active": false,
+      "active": true,
       "category": "tops",
       "discount": 57.3,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/491380/item/eugoods_65_491380_3x4.jpg",
-      "last_seen": "2026-12-29T22:10:57.452071+00:00",
+      "last_seen": "2026-12-30T06:21:00.970156+00:00",
       "name": "Oxford Hemd (boxy, gestreift)",
       "original_price": 34.9,
       "price": 14.9,
       "product_id": "E491380-000",
       "sizes": [
-        "S"
+        "M"
       ],
-      "url": "https://www.uniqlo.com/de/de/products/E491380-000/00?colorDisplayCode=65&sizeDisplayCode=003"
+      "url": "https://www.uniqlo.com/de/de/products/E491380-000/00?colorDisplayCode=65&sizeDisplayCode=004"
     },
     "E491956-000": {
       "active": false,
@@ -4104,11 +4105,11 @@
       "url": "https://www.uniqlo.com/de/de/products/E492366-000/00?colorDisplayCode=31&sizeDisplayCode=004"
     },
     "E492577-000": {
-      "active": false,
+      "active": true,
       "category": "tops",
       "discount": 67.7,
       "image_url": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/492577/item/eugoods_37_492577_3x4.jpg",
-      "last_seen": "2026-12-29T21:35:46.985778+00:00",
+      "last_seen": "2026-12-30T06:21:00.970013+00:00",
       "name": "3D Knit Pullover (nahtlos, V-Ausschnitt, gestreift)",
       "original_price": 39.9,
       "price": 12.9,
